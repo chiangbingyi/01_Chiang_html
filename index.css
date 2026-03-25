@@ -1,0 +1,233 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  margin: 0;
+}
+html {
+  font-size: 100%;
+}
+body {
+  font-family: "Courier New", Courier, monospace;
+  color: black;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+  border-radius: 0 0 20px 20px;
+}
+a {
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+}
+.logo {
+  width: 50px;
+  margin-top: 14px;
+}
+nav {
+  display: flex;
+  font-size: 1.25rem;
+  text-align: center;
+  list-style: none;
+  gap: 2rem;
+}
+nav div {
+  border-right: 2px solid grey;
+  padding-right: 1.5rem;
+}
+nav div:last-child {
+  border: none;
+}
+nav a {
+  color: grey;
+}
+nav a:hover {
+  color: rgb(129, 22, 129);
+  font-weight: 500;
+}
+.auth {
+  display: flex;
+  align-items: center;
+}
+.auth img {
+  height: 18px;
+}
+.auth .login {
+  font-size: 18px;
+  color: grey;
+}
+.banner-area {
+  height: 250px;
+  display: flex;
+  justify-content: center;
+}
+.banner {
+  width: 60%;
+  height: 100%;
+  background-image: url(https://images.steamusercontent.com/ugc/155775956858349789/60AF54920F905AB59904CD5BCB12AE921926DA6B/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.banner h1 {
+  color: white;
+  font-size: 50px;
+}
+section {
+  width: 100%;
+  height: 482px;
+  display: flex;
+  justify-content: center;
+}
+.section-area {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+}
+div.section1 {
+  width: 20%;
+}
+.album1 {
+  border-bottom: 2px black solid;
+  width: 80%;
+  padding: 5px 5px 0 0;
+}
+.section1 div {
+  border-radius: 8px;
+}
+.section01 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 80%;
+  margin-top: 15px;
+}
+.section01 a {
+  color: white;
+  font-size: 15px;
+}
+.section01 div.m {
+  background-color: grey;
+  padding: 4px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section01 div.m:hover {
+  background-color: orange;
+}
+
+.section01 div.n {
+  background-color: orange;
+}
+.section2 {
+  width: 80%;
+}
+.album2 {
+  border-bottom: 2px black solid;
+  padding: 5px 0 0 0;
+}
+.section02 {
+  display: flex;
+}
+.section2-1 {
+  width: 30%;
+}
+.box1 {
+  width: 100%;
+  height: 180px;
+  margin: 15px 5px 5px 5px;
+}
+.title1 {
+  border-radius: 8px;
+  background-color: orange;
+  font-size: 12px;
+  width: 30%;
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box01 {
+  display: flex;
+  padding: 10px 0 0 0;
+}
+.I {
+  font-size: 12px;
+  width: 100%;
+}
+.T {
+  font-size: 12px;
+  width: 350%;
+}
+.box2 {
+  width: 100%;
+  height: 180px;
+  margin: 5px;
+}
+.title2 {
+  border-radius: 8px;
+  background-color: orange;
+  font-size: 12px;
+  width: 30%;
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+div.P {
+  padding: 10px 0 0 0;
+  width: 75%;
+}
+.box3 {
+  width: 70%;
+  height: 360px;
+  margin: 15px 5px 5px 5px;
+}
+.title3 {
+  border-radius: 8px;
+  background-color: orange;
+  font-size: 12px;
+  width: 12%;
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.video {
+  padding: 10px 0 0 0;
+}
+.socialmedia {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.YT {
+  height: 30px;
+}
+.IG {
+  height: 45px;
+}
+footer {
+  height: 25px;
+  background-color: orange;
+  display: flex;
+  justify-content: right;
+}
+.footer {
+  font-size: 12px;
+  color: black;
+  padding-right: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
